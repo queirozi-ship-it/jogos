@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: white;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Título principal */
+h1 {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+
+/* Subtítulos */
+h2 {
+    color: #ffd700;
+    margin-top: 30px;
+}
+
+/* Parágrafos */
+p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+/* Imagens */
+img {
+    width: 300px;
+    max-width: 90%;
+    border-radius: 15px;
+    border: 3px solid white;
+    margin: 15px 0;
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Listas */
+ul,
+ol {
+    list-style-position: inside;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    width: 300px;
+    margin: 20px auto;
+}
+
+li {
+    padding: 8px;
+    font-size: 18px;
+}
+
+/* Efeito nos itens */
+li:hover {
+    color: #ffd700;
+    cursor: pointer;
+}
+
+Também recomendo corrigir esta parte do HTML:
+
+<h2>ranking</h2>
+
+<ol>
+    <li>Minecraft</li>
+    <li>Fortnite</li>
+    <li>Valorant</li>
+</ol>
